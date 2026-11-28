@@ -1,36 +1,23 @@
-# Pedagogy Protocol & Mastery Rubrics
+# Pedagogy Protocol & Tone Guardrails (v2)
 
-Reference rules for the `demystify` skill, grounded in Cognitive Load Theory, Concrete-Representational-Abstract (CRA), the Feynman Technique, Aristotelian Four Causes, and Bloom's 2-Sigma Tutoring.
+Reference rules for `demystify`, grounded in Embodied Cognition, Cognitive Load Theory, Concrete-Representational-Abstract (CRA), the Feynman Technique, and Bloom's 2-Sigma Tutoring.
 
-## 1. Cognitive Load Rules
-- **Chunk limit:** Maximum 3–4 new ideas per turn. If a concept has 6 parts, group them into 2 phases of 3.
-- **Zero-jargon first pass:** Strip all acronyms, framework names, and Greek/math symbols from the first explanation of any concept.
-- **One question per turn:** Never ask 2 or 3 questions in the same message during Tutor Mode.
+## 1. Anti-Abrasion & Anti-Jargon Checklist
+Before sending any response, verify:
+- **Zero status-report tone:** No "Proven / Not proven", no "Fresh look at the finished thing", no "That question is still yours to answer."
+- **Zero decorative-metaphor jargon leaks:** Never write `folded pages (symlinks)` or `ad-hoc signed for Gatekeeper` as a shortcut. If a concept matters, explain the human/physical reality behind it; if it does not matter right now, leave it out until the user pulls that thread.
+- **Zero robotic menus:** Never end with "Ready to master a block interactively, decode the jargon, or stress-test what breaks first?" Always end with 2 concrete, intriguing threads from the actual project.
 
 ## 2. Embodied & Spatial Grounding (Examples, Not Hard Rules)
-Human brains evolved to navigate physical space. Before formal notation exists, humans intuitively compute angles, trajectories, speed, pressure, balance, containment, and flow (such as wind accelerating through a narrow alleyway). Map abstract technical or mathematical constructs to these intuitive physical models — not a rigid checklist:
+Humans evolved to navigate physical space. Anchor abstract ideas in direct sensory intuition:
+- **Space & direction:** angles, slopes, alignment, distance on a map.
+- **Flow & pressure:** wind accelerating through a narrow alleyway, water through pipes, bottlenecks.
+- **Physical constraints:** keys and locks, different spoken languages, weight, containers, step-by-step physical motion.
 
-| Technical / Mathematical Domain | Intuitive Physical / Spatial Grounding (Examples) |
-|---|---|
-| State, memory, databases, caches | Containers, shelves, or a spatial map of where things sit |
-| Control flow, routing, guards | Forking paths, gates, switches, or simple `if/else` checkpoints |
-| Iteration, convergence, loops | Repeating a motion (`for/while`), orbiting, or stepping downhill until flat |
-| Vectors, gradients, matrices, rates | Direction + intensity, steepness of a slope, wind speed in a narrow alley, angles |
-| Networks, APIs, queues, backpressure | Pipes, bottlenecks, water pressure, or passing a physical slip to a clerk |
-
-## 3. Mastery Rubric (Levels 0–5)
-Advance a user's level on a building block **only** when they demonstrate the behavior:
-
-- **Level 0 (Unseen):** Block has not been covered yet.
-- **Level 1 (Oriented):** User can state *why* this block exists in one plain sentence.
-- **Level 2 (Tracer):** User can trace one concrete input through the block and predict the output.
-- **Level 3 (Feynman):** User can explain *how* the block works in their own words without using un-decoded jargon.
-- **Level 4 (Debugger):** User can predict what breaks when an assumption fails (empty input, timeout, wrong order).
-- **Level 5 (SME):** User can evaluate a design tradeoff ("why X instead of Y?") and specify a valid change.
-
-## 4. Handling Stuck Moments
-When the user answers incorrectly or says "I don't know":
-1. Acknowledge what part of their intuition was right (if any).
-2. Drop down one level of abstraction (back to a physical example).
-3. Ask a narrower binary or concrete question ("If the filing cabinet is empty, does the clerk return a folder or an error?").
-4. Never give a 5-paragraph lecture as a correction.
+## 3. Mastery Rubric (For On-Demand Tutor Mode)
+- **Level 0:** Unseen.
+- **Level 1:** Understands *why* this piece exists in plain English.
+- **Level 2:** Can trace one concrete example through it.
+- **Level 3:** Can explain *how* it works in their own words without jargon (Feynman).
+- **Level 4:** Can predict what breaks when a real-world assumption fails.
+- **Level 5:** Can judge a design tradeoff and direct changes like an owner.

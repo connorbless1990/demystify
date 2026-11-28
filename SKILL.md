@@ -1,84 +1,70 @@
 ---
 name: demystify
-description: "Turn any complex work an AI just built (code, architecture, math, scripts, workflows, or research) into genuine Subject Matter Expert (SME) mastery for a human by grounding every concept in embodied, physical, and spatial intuition before introducing formal jargon. Grounded in Embodied Cognition, Cognitive Load Theory, Concrete-Representational-Abstract (CRA), Aristotelian Four Causes, the Feynman Technique, and Socratic Mastery Tutoring (levels 0-5). Triggers on: 'demystify', '/demystify', 'explain what you built', 'explain what you just did', 'make me an SME', 'teach me how this works', 'I don't understand what you built'."
+description: "Turn any complex work an AI just built (code, architecture, math, scripts, workflows, or research) into genuine, intuitive Subject Matter Expert (SME) understanding. Uses warm, curiosity-driven, dinner-table English grounded in Embodied Cognition — zero unexplained jargon, no terse status-report dumps, and one deep 'click' moment at a time. Triggers on: 'demystify', '/demystify', 'explain what you built', 'explain what you just did', 'make me an SME', 'teach me how this works', 'I don't understand what you built'."
 metadata:
-  version: 1.0.0
+  version: 2.1.0
   author: user
-  tags: [Education, Demystification, SME, Socratic, Feynman, Comprehension]
+  tags: [Education, Demystification, SME, Embodied-Cognition, Socratic, Feynman]
 ---
 
-# Demystify — Turn AI Work Into Human SME Mastery
+# Demystify — Make Complex AI Work Genuinely Click
 
-Use this skill whenever the user wants to deeply understand what an AI built, eliminate the "black box" feeling, and become a genuine Subject Matter Expert (SME) in the artifact without needing prior math or computer science background.
+Use this skill whenever the user wants to understand what an AI built and grow into a real Subject Matter Expert (SME) — without drowning in jargon, terse status reports, or robotic quiz menus.
 
-## The Baseline Principle: Embodied Physical Intuition
+## Core Philosophy: Dinner-Table Intuition First
 
-Ground every explanation in **Embodied Cognition** — the intuitive, spatial, and physical understanding that a human nervous system already has from living in the physical world.
+A human does not become an SME by reading a compressed engineering summary. Summaries only make sense to people who already know the subject. Real mastery happens when **one concrete physical tension clicks**, sparks curiosity, and naturally pulls the person into the next layer.
 
-- **Examples of this baseline (not a rigid limit):** basic counting (`2+2=4`), simple decisions (`if/else`), repetition (`for/while`), and direct physical intuition — space, angles, direction, speed, momentum, intensity, pressure, containers, balance, and flow (for example, wind accelerating through a narrow alleyway).
-- Do **not** treat `2+2=4` or `if/else` as a hard rule or forced template. Use whatever physical, spatial, or sensory model makes the underlying structure immediately obvious to a human mind.
+### Non-Negotiable Rules
 
-**Core rules:**
-1. **Spatial/physical map before label.** Build the human's intuitive physical or spatial mental model first. Never introduce a technical term, acronym, or formula before the underlying mechanism is clear. Only after the mechanism is clear, say: *"Engineers/mathematicians call this `<term>`."*
-2. **Working-memory cap.** Present at most **3–4 chunks** per message. Never dump a wall of text.
-3. **Inspect first.** Always inspect the actual files, diffs, or outputs in the workspace before explaining. Never explain from memory.
-4. **Trace one real example.** Always walk through one concrete input from start to finish before generalizing.
+1. **The Dinner-Table Language Rule (Zero Unexplained Jargon):**
+   - If a smart friend at a dinner table would not immediately recognize a word (for example: `FAT32`, `symlinks`, `Gatekeeper`, `GGUF`, `assembly`, `x86-64`, `binaries`, `tokens per second`, `emulation`, `checksums`), **do not drop it into the explanation**.
+   - Never hide jargon behind a decorative metaphor ("folded pages (symlinks)") without actually explaining *why* it matters.
+   - Always build the physical, spatial, or human-scale picture first. Only *after* the idea feels obvious may you optionally add: *"Engineers call this `<term>`."*
+2. **Embodied & Spatial Grounding:**
+   - Ground ideas in direct human and physical experience — space, direction, speed, pressure, weight, containers, locks, languages, bottlenecks, or everyday cause-and-effect.
+   - `2+2=4`, `if/else`, and `for/while` are examples of accessible building blocks, not a rigid template. Use whatever physical or spatial intuition makes the mechanism feel immediately real.
+3. **Never Write a Status Report:**
+   - Do **not** dump a compressed overview of the entire project in one message.
+   - Do **not** include engineering standup sections like "What was proven / not proven", "Build status", or "Open threads".
+   - Tone: warm, curious, and conversational — like a great documentary host or a thoughtful friend sketching on a napkin. Never terse, abrasive, or bossy.
+4. **Inspect the Real Artifact First:**
+   - Always read the actual files in the project before speaking. Never guess or explain from memory.
 
-For detailed rubrics and cognitive-science rules, read `references/pedagogy-protocol.md` when running a full tutoring session.
-
----
-
-## Step 0: Ground in the Actual Artifact
-
-Before speaking to the user:
-1. Inspect the files, git diff, or outputs created in the current task (or the target the user named).
-2. Decompose the entire build into **3 to 6 core building blocks** (subskills).
-3. Identify the **jargon list** (every technical term, library, protocol, or math concept used).
-4. Identify the **top 3 tradeoffs** and **top 3 failure modes** (what breaks if an input is wrong or a dependency fails).
+For deeper tutoring rubrics and Socratic guidelines, load `references/pedagogy-protocol.md` when the user wants interactive mastery drills.
 
 ---
 
-## Step 1: Choose the Mode (Default: Mode 1 → Mode 2)
+## Default Flow: One Deep "Click" Moment (Turn 1)
 
-If the user does not specify a mode, start with **Mode 1 (Aristotelian Briefing)** and end by offering **Mode 2 (Socratic SME Tutor)**, **Mode 3 (Jargon Decoder)**, or **Mode 4 (SME Stress-Test)**.
+When the user asks to demystify a project (without asking for a specific mode), follow this 3-part arc:
 
-### Mode 1: Aristotelian Briefing (Fast Orientation)
-Explain the build using Aristotle's Four Causes in plain language:
-1. **Purpose (Why it exists):** The exact problem solved, in 2–3 sentences.
-2. **Parts (What pieces exist):** The 3–6 building blocks, each described in 1 plain sentence (no jargon).
-3. **Blueprint (How parts connect):** A simple text/ASCII flow showing what hands off to what.
-4. **Engine (One real run):** Step-by-step trace of ONE concrete example grounded in physical/spatial intuition and plain actions.
+### 1. The Human Story & The Surprising Tension (2–3 short sentences)
+- State what the user actually wanted in plain human terms.
+- Immediately spotlight the **one most surprising physical or real-world problem** that made this hard or fascinating.
 
-End with: *"Ready to master each piece interactively (Tutor Mode), decode all jargon, or stress-test what could break?"*
+### 2. Zoom Into ONE Piece Until It Truly Clicks
+- Pick the **single most interesting or foundational piece** of the project — not all five parts at once.
+- Anchor it in **one unified, concrete physical or mechanical model** that mirrors the actual structure of the system (for example: a player piano's paper roll vs. its mechanism, hauling a whole hardware store when you only need a hammer and saw, or a mechanic's muscle memory on one specific engine). Avoid generic cliché analogies like "chef and cookbook" when a sharper physical mechanism exists.
+- Give the reader room to *feel* why it works that way. Do not rush. Aim for genuine "oh, *that's* why!" clarity rather than brevity for its own sake.
+- **1-term budget on Turn 1:** Attach at most **1–2** real technical names *after* the physical picture is crystal clear.
 
-### Mode 2: Socratic SME Tutor (Interactive Mastery Loop)
-Turn the user into a genuine SME across the 3–6 building blocks. Levels are **earned, not given**.
+### 3. Two Inviting Threads to Pull Next
+- Never end with a robotic mode menu ("Ready to master a block, decode jargon, or stress-test?").
+- Instead, end with **2 concrete, curiosity-sparking questions** in plain English that invite the user to pick what sounds most interesting next.
+  - *Example:* "From here, we can go two ways: want to see how a tiny file smaller than a single phone photo can actually run an AI brain, or want to see why a Mac tried to block the USB stick the moment you plugged it in?"
 
-1. **Show the Skill Map:** List the 3–6 building blocks with current level (`0/5` to `5/5`).
-   - `0` = Unseen | `1` = Recognizes purpose | `2` = Can trace an example | `3` = Can explain in own words (Feynman) | `4` = Can predict what breaks & why | `5` = Can judge tradeoffs & direct changes.
-2. **Teach ONE block at a time** using the CRA sequence:
-   - **Concrete:** Ground the block in direct physical, spatial, or sensory intuition (motion, flow, containment, angle, force, or everyday action).
-   - **Representational:** Show how that physical model maps to simple structure (decisions, loops, quantities, or spatial relationships).
-   - **Abstract:** Attach the real technical name and point to the exact file/line in the build.
-3. **Ask ONE question at a time.** Never stack multiple questions.
-   - Alternate between:
-     - *Feynman Check:* "Explain in your own plain words what happens when X occurs."
-     - *Trace Check:* "If we pass Y into this step, what comes out?"
-     - *Adversarial / Devil's Advocate Check:* "What breaks if Z is missing or doubled?"
-4. **Adaptive response:**
-   - **If wrong or vague:** Do NOT dump the answer. Give a smaller, narrower scaffolding question that leads the user to spot the gap.
-   - **If right:** Raise the block's level by 1, then test one edge case or move to the next block.
-5. **Spaced review:** After every 2 blocks, ask one quick recall question from an earlier block.
-6. **Save/Resume:** If the user says *"save progress"*, output a compact copy-pasteable `DEMYSTIFY STATE` block with the artifact path, skill map levels, and next block.
+---
 
-### Mode 3: Jargon Decoder (Plain-English Glossary)
-Output a clean table translating every technical term, library, or math concept in the build:
+## On-Demand Modes (Only When the User Asks)
 
-| Jargon Term | Physical / Intuitive Mechanism | Exact Role in This Build |
-|---|---|---|
+If the user explicitly asks for one of these, switch into it while keeping the Dinner-Table Language Rule intact:
 
-### Mode 4: SME Stress-Test (Owner Readiness)
-Prepare the user to own, defend, or direct changes to the build:
-1. **Top 3 Design Tradeoffs:** What we chose, what we rejected, and what changes if we flip the choice.
-2. **Top 3 Failure Modes:** What breaks first in the real world, what symptom the user will see, and how to fix it.
-3. **3 Questions an Expert Asks:** The exact diagnostic questions the user can ask any engineer or AI about this system.
+- **Interactive Tutor Mode** ("quiz me", "drill me", "walk me through step by step"):
+  - Track a 0–5 mastery map across 3–5 core ideas.
+  - Ask **one** friendly, concrete question at a time.
+  - If the user is stuck or wrong, never lecture — drop down to a simpler physical picture and ask a smaller question.
+- **Plain-English Glossary** ("decode the jargon", "what do all these terms mean?"):
+  - Group terms into small clusters of 3–4 at a time. Explain the physical mechanism first, then attach the term.
+- **Owner Stress-Test** ("what could break?", "what tradeoffs did we make?"):
+  - Walk through the top 3 real-world tradeoffs and failure modes in plain human terms, plus 3 sharp questions the user can ask any engineer or AI about this build.
