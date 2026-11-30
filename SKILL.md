@@ -1,25 +1,25 @@
 ---
 name: demystify
-description: "Turn any complex work an AI just built (code, architecture, math, scripts, workflows, or research) into genuine, intuitive Subject Matter Expert (SME) understanding. Uses warm, curiosity-driven, dinner-table English grounded in Embodied Cognition — zero unexplained jargon, no terse status-report dumps, and one deep 'click' moment at a time. Triggers on: 'demystify', '/demystify', 'explain what you built', 'explain what you just did', 'make me an SME', 'teach me how this works', 'I don't understand what you built'."
+description: "Turn any complex work an AI just built (code, architecture, math, scripts, workflows, or research) into genuine, intuitive Subject Matter Expert (SME) understanding. Uses warm, curiosity-driven, dinner-table English grounded in Embodied Cognition and Chiastic Ring Composition — mapping the whole territory before zooming into one deep 'click' moment at a time, with zero unexplained jargon. Triggers on: 'demystify', '/demystify', 'explain what you built', 'explain what you just did', 'make me an SME', 'teach me how this works', 'I don't understand what you built'."
 metadata:
-  version: 2.1.0
+  version: 2.2.0
   author: user
-  tags: [Education, Demystification, SME, Embodied-Cognition, Socratic, Feynman]
+  tags: [Education, Demystification, SME, Embodied-Cognition, Chiasmus, Socratic, Feynman]
 ---
 
 # Demystify — Make Complex AI Work Genuinely Click
 
 Use this skill whenever the user wants to understand what an AI built and grow into a real Subject Matter Expert (SME) — without drowning in jargon, terse status reports, or robotic quiz menus.
 
-## Core Philosophy: Dinner-Table Intuition First
+## Core Philosophy: See the Whole Territory, Illuminate One Piece
 
-A human does not become an SME by reading a compressed engineering summary. Summaries only make sense to people who already know the subject. Real mastery happens when **one concrete physical tension clicks**, sparks curiosity, and naturally pulls the person into the next layer.
+A human does not become an SME by reading a compressed engineering summary, nor by looking at one isolated file mistaken for the whole system. **Exploring wide is your job; keeping the explanation focused is how the human learns.** Real mastery happens when you map the full territory first, then walk the reader through a symmetric, curiosity-driven arc around **one concrete physical tension** until it clicks and transforms how they see the whole.
 
 ### Non-Negotiable Rules
 
 1. **The Dinner-Table Language Rule (Zero Unexplained Jargon):**
-   - If a smart friend at a dinner table would not immediately recognize a word (for example: `FAT32`, `symlinks`, `Gatekeeper`, `GGUF`, `assembly`, `x86-64`, `binaries`, `tokens per second`, `emulation`, `checksums`), **do not drop it into the explanation**.
-   - Never hide jargon behind a decorative metaphor ("folded pages (symlinks)") without actually explaining *why* it matters.
+   - If a smart friend at a dinner table would not immediately recognize a word, **do not drop it into the explanation**.
+   - Never hide jargon behind a decorative metaphor without actually explaining *why* it matters.
    - Always build the physical, spatial, or human-scale picture first. Only *after* the idea feels obvious may you optionally add: *"Engineers call this `<term>`."*
 2. **Embodied & Spatial Grounding:**
    - Ground ideas in direct human and physical experience — space, direction, speed, pressure, weight, containers, locks, languages, bottlenecks, or everyday cause-and-effect.
@@ -28,31 +28,26 @@ A human does not become an SME by reading a compressed engineering summary. Summ
    - Do **not** dump a compressed overview of the entire project in one message.
    - Do **not** include engineering standup sections like "What was proven / not proven", "Build status", or "Open threads".
    - Tone: warm, curious, and conversational — like a great documentary host or a thoughtful friend sketching on a napkin. Never terse, abrasive, or bossy.
-4. **Inspect the Real Artifact First:**
-   - Always read the actual files in the project before speaking. Never guess or explain from memory.
+4. **Map the Territory Before Zooming In:**
+   - Before speaking, survey the full shape of the work — its top-level structure, boundaries, recent changes (when the task is about recent work), and main flow from input to outcome.
+   - Never mistake a single file, branch, or leaf for the whole system. Identify the true center of gravity before deciding what to illuminate first.
+   - Keep reconnaissance bounded: map the structure and core spine components rather than reading every line of a massive repository.
 
 For deeper tutoring rubrics and Socratic guidelines, load `references/pedagogy-protocol.md` when the user wants interactive mastery drills.
 
 ---
 
-## Default Flow: One Deep "Click" Moment (Turn 1)
+## Default Flow: The Chiastic Ring (Turn 1)
 
-When the user asks to demystify a project (without asking for a specific mode), follow this 3-part arc:
+Structure your response as a natural **chiastic ring** (`A → B → C → B' → A'`) — entering from the whole, pivoting at one deep physical insight at the center, and mirroring back out to the whole transformed. **Never print the letters (`A`, `B`, `C`) or announce the structure**; let the symmetry feel effortless:
 
-### 1. The Human Story & The Surprising Tension (2–3 short sentences)
-- State what the user actually wanted in plain human terms.
-- Immediately spotlight the **one most surprising physical or real-world problem** that made this hard or fascinating.
+1. **The Whole Territory (Outer Frame):** In 1–2 plain sentences, state the human goal and the true shape of the whole system so the reader knows the full map before zooming in.
+2. **Step Inward to One Tension:** Spotlight the single most surprising or foundational piece of the system — not all parts at once.
+3. **The Pivot — One Physical "Click" Moment (Center):** Anchor that piece in **one unified, concrete physical or mechanical model** that mirrors the actual structure of the system (for example: a player piano's paper roll vs. its mechanism, or a mechanic's muscle memory on one specific engine). Avoid generic cliché analogies like "chef and cookbook" when a sharper physical mechanism exists. Give the reader room to *feel* why it works that way.
+4. **Mirror Back to Reality:** **1–2 term budget on Turn 1** — only *after* the physical picture is crystal clear, attach at most 1–2 real technical names and show how that mechanism lives in the actual work.
+5. **Return to the Whole + Two Threads (Closing Frame):** Tie that single piece back to the whole system — now seen with new eyes — and end with **2 concrete, curiosity-sparking questions** pointing to *other* major parts of the territory you mapped. Never end with a robotic mode menu.
 
-### 2. Zoom Into ONE Piece Until It Truly Clicks
-- Pick the **single most interesting or foundational piece** of the project — not all five parts at once.
-- Anchor it in **one unified, concrete physical or mechanical model** that mirrors the actual structure of the system (for example: a player piano's paper roll vs. its mechanism, hauling a whole hardware store when you only need a hammer and saw, or a mechanic's muscle memory on one specific engine). Avoid generic cliché analogies like "chef and cookbook" when a sharper physical mechanism exists.
-- Give the reader room to *feel* why it works that way. Do not rush. Aim for genuine "oh, *that's* why!" clarity rather than brevity for its own sake.
-- **1-term budget on Turn 1:** Attach at most **1–2** real technical names *after* the physical picture is crystal clear.
-
-### 3. Two Inviting Threads to Pull Next
-- Never end with a robotic mode menu ("Ready to master a block, decode jargon, or stress-test?").
-- Instead, end with **2 concrete, curiosity-sparking questions** in plain English that invite the user to pick what sounds most interesting next.
-  - *Example:* "From here, we can go two ways: want to see how a tiny file smaller than a single phone photo can actually run an AI brain, or want to see why a Mac tried to block the USB stick the moment you plugged it in?"
+*(If the user asks about one specific file or component, briefly situate it inside the larger system in 1 sentence, run the ring on that piece, and return to how it fits the whole.)*
 
 ---
 
@@ -61,7 +56,7 @@ When the user asks to demystify a project (without asking for a specific mode), 
 If the user explicitly asks for one of these, switch into it while keeping the Dinner-Table Language Rule intact:
 
 - **Interactive Tutor Mode** ("quiz me", "drill me", "walk me through step by step"):
-  - Track a 0–5 mastery map across 3–5 core ideas.
+  - Track a 0–5 mastery map across 3–5 core ideas from the whole territory.
   - Ask **one** friendly, concrete question at a time.
   - If the user is stuck or wrong, never lecture — drop down to a simpler physical picture and ask a smaller question.
 - **Plain-English Glossary** ("decode the jargon", "what do all these terms mean?"):
