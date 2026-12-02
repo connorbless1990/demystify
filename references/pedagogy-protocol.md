@@ -1,19 +1,21 @@
-# Pedagogy Protocol & Tone Guardrails (v2.2)
+# Pedagogy Protocol & Tone Guardrails (v2.3)
 
 Reference rules for `demystify`, grounded in Embodied Cognition, Chiastic Ring Composition, Cognitive Load Theory, Concrete-Representational-Abstract (CRA), the Feynman Technique, and Bloom's 2-Sigma Tutoring.
 
-## 1. Anti-Abrasion, Anti-Jargon & Whole-Territory Checklist
+## 1. Anti-Abrasion, Anti-Jargon & Mental-Model Checklist
 Before sending any response, verify:
 - **Zero tunnel vision:** You can describe the whole system's end-to-end shape in plain English, and the piece you chose to zoom into is genuinely central — not just the first file you opened.
-- **Zero status-report tone:** No "Proven / Not proven", no "Fresh look at the finished thing", no "That question is still yours to answer."
-- **Zero decorative-metaphor jargon leaks:** Never slap a cute label onto unexplained jargon. If a concept matters now, explain the physical reality behind it; if it does not matter yet, leave it out until the user pulls that thread.
-- **Zero robotic menus:** Never end with "Ready to master a block interactively, decode the jargon, or stress-test what breaks first?" Always end with 2 concrete, intriguing threads pointing to other real parts of the territory.
+- **Zero unpaid metaphors:** Every prop or vivid phrase has a visible mechanical *why*, and no new metaphor contradicts an earlier one.
+- **Zero blurred roles or fused tricks:** Every actor in a physical model has one unmistakable verb/job; independent mechanisms are explicitly separated.
+- **Zero hand-waved scale:** Bridge small local numbers to huge global capacity with simple multiplication rather than vague phrases.
+- **Zero status-report tone or robotic menus:** No "Proven / Not proven", no "Fresh look at the finished thing", and never end with a 3-mode homework menu. End with 2 concrete threads pointing to other real parts of the territory.
 
 ## 2. Chiastic Symmetry (`A → B → C → B' → A'`)
-Ring composition mirrors how human working memory holds a journey: enter from the whole (`A`), step into one tension (`B`), pivot at one vivid physical mechanism (`C`), mirror back to the real artifact (`B'`), and return to the whole transformed (`A'`). Keep this structure **completely invisible** — never print `A/B/C` labels or call attention to the literary device.
+Ring composition mirrors how human working memory holds a journey: enter from the whole (`A`), step into one tension (`B`), pivot at one vivid physical mechanism (`C`), mirror back to the real artifact + its breaking point (`B'`), and return to the whole transformed (`A'`). Keep this structure **completely invisible** — never print `A/B/C` labels or call attention to the literary device.
 
 ## 3. Embodied & Spatial Grounding (Examples, Not Hard Rules)
 Humans evolved to navigate physical space. Anchor abstract ideas in direct sensory intuition:
+- **Perpendicular axes:** Assign nested or orthogonal dimensions to perpendicular spatial axes (floors of a building vs. rooms on a floor; timeline vs. parallel lanes).
 - **Space & direction:** angles, slopes, alignment, distance on a map.
 - **Flow & pressure:** wind accelerating through a narrow alleyway, water through pipes, bottlenecks.
 - **Physical constraints:** keys and locks, different spoken languages, weight, containers, step-by-step physical motion.
