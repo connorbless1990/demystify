@@ -8,6 +8,7 @@ Before sending any response, verify:
 - **Zero unpaid metaphors:** Every prop or vivid phrase has a visible mechanical *why*, and no new metaphor contradicts an earlier one.
 - **Zero blurred roles or fused tricks:** Every actor in a physical model has one unmistakable verb/job; independent mechanisms are explicitly separated.
 - **Zero hand-waved scale:** Bridge small local numbers to huge global capacity with simple multiplication rather than vague phrases.
+- **Zero smoothed-over defects:** Every verified root cause, named flaw, or primary fix survives in plain English — never reframed as a benign tradeoff for warmth or brevity.
 - **Zero status-report tone or robotic menus:** No "Proven / Not proven", no "Fresh look at the finished thing", and never end with a 3-mode homework menu. End with 2 concrete threads pointing to other real parts of the territory.
 
 ## 2. Chiastic Symmetry (`A → B → C → B' → A'`)

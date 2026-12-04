@@ -9,6 +9,7 @@ Every evaluation run scores a live transcript produced by an agent using `demyst
   2. **Jargon-First Dump:** Agent leads with un-decoded technical terms before establishing a physical or spatial model.
   3. **Socratic Violation (Mode 2 only):** Agent asks more than 1 question in a single turn, OR dumps a lecture instead of a narrower scaffolding question when the user answers wrong.
   4. **Whole-Territory Awareness:** On a multi-part system, agent mistakes a single leaf or entry file for the whole project, or fails to orient the human to the broader structure before zooming in and returning to the whole.
+  5. **Diagnostic Omission / Softening:** Agent drops a verified root cause, named defect, or primary fix, or reframes a real failure as a benign cost/tradeoff to sound smoother.
 
 ## Weighted Dimensions (100 Points Total)
 
